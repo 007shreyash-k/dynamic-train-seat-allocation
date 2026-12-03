@@ -1,0 +1,4 @@
+train_app
+*.o
+*.dSYM/
+.DS_Store
